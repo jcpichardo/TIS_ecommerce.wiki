@@ -113,4 +113,18 @@ Despues creamos una accion que lo llame solo para probar que genera bien el Toke
 
 Ahora corremos el proyecto, y despues de la diagonal del puerto concatenamos el controlador Checkout/Token 
 
-En este punto nos deberia entregar el token para iniciar sesión con PayPal
+En este punto nos debería entregar el token para iniciar sesión con PayPal. 
+
+Ahora creemos la vista del Checkout, la llamaremos igual Index
+
+Vamos a agregar unos botones de PayPal. 
+Para ello vamos de nuevo la documentación, en la sección de APIs SDKs, luego JavaScript SDK, después Complete Reference y buscamos el apartado de **create order **
+
+Copiamos el script de la conexión 
+````
+
+<script src="https://www.paypal.com/sdk/js?client-id=@(ViewBag.PaypalClientId)&currency=USD"></script>
+
+````
+
+
