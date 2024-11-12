@@ -2,26 +2,28 @@
 
 1. Ingresaremos al sitio de **[PayPal for developers](https://developer.paypal.com/home/)**
 
-2. Vamos a Testing Tools y despues a Sandbox Accounts
+2. Creamos una cuenta de acceso
 
-3. Create account de tipo Business, esta cuenta nos ayudara a recibir los pagos. 
+3. Vamos a Testing Tools y despues a Sandbox Accounts
 
-4. Ahora creamos una cuenta tipo Personal, esta cuenta nos ayudara a enviar los pagos. 
+4. Create account de tipo Business, esta cuenta nos ayudara a recibir los pagos. 
 
-5. Siguiente paso, creamos una aplicación que asociaremos a la cuenta de tipo Bussines
+5. Ahora creamos una cuenta tipo Personal, esta cuenta nos ayudara a enviar los pagos. 
 
-6. Le colocamos un nombre particular
+6. Siguiente paso, creamos una aplicación que asociaremos a la cuenta de tipo Bussines
 
-7. Seleccionamos tipo Merchant 
+7. Le colocamos un nombre particular
+
+8. Seleccionamos tipo Merchant 
 
 _Si tienes una tienda en línea que acepta pagos directamente de los clientes, usarías una App Merchant._
 _Si tienes un marketplace donde actúas como intermediario entre compradores y vendedores, entonces te conviene una Platform para manejar los flujos de pago complejos._
 
-8. Verificamos que este asociada la cuenta de tipo Bussies 
+9. Verificamos que este asociada la cuenta de tipo Bussies 
 
-9. Correcto, con este proceso PayPal nos acaba de crear las credenciales para el uso de su API 
+10. Correcto, con este proceso PayPal nos acaba de crear las credenciales para el uso de su API 
 
-10. Ahora vamos a nuestro proyecto al archivo de configuarción para colocar estas credenciales. 
+11. Ahora vamos a nuestro proyecto al archivo de configuarción para colocar estas credenciales. 
 El URL se obtiene de API's SDK's - REST APIs - Api Request, tomamos el que dice Sandbox
 
 ````
@@ -32,7 +34,7 @@ El URL se obtiene de API's SDK's - REST APIs - Api Request, tomamos el que dice 
     "Url": "https://api-m.sandbox.paypal.com"
   }
 ````
-11. Ahora creamos un nuevo controlador llamado CheckoutController 
+12. Ahora creamos un nuevo controlador llamado CheckoutController 
 
 El primer paso sera leer el archivo de congiguración, por lo tanto se requieren 3 variables que almacenen los valores de las credenciales de PayPal
 
