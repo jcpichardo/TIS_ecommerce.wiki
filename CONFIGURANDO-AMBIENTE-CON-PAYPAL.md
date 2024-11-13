@@ -34,7 +34,9 @@ El URL se obtiene de API's SDK's - REST APIs - Api Request, tomamos el que dice 
     "Url": "https://api-m.sandbox.paypal.com"
   }
 ````
-12. Ahora creamos un nuevo controlador llamado CheckoutController 
+# 8. IMPLEMENTANDO UN PROTOTIPO DE VENTANA DE PAGOS
+
+Ahora creamos un nuevo controlador llamado CheckoutController 
 
 El primer paso sera leer el archivo de congiguración, por lo tanto se requieren 3 variables que almacenen los valores de las credenciales de PayPal
 
