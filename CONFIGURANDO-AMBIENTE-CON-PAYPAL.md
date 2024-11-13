@@ -1,4 +1,4 @@
-# CREACIÓN DE UNA CUENTA PAYPAL EN SANDBOX (MODO PRUEBAS)
+# 7. CREACIÓN DE UNA CUENTA PAYPAL EN SANDBOX (MODO PRUEBAS)
 
 1. Ingresaremos al sitio de **[PayPal for developers](https://developer.paypal.com/home/)**
 
