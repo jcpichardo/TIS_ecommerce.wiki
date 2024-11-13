@@ -19,7 +19,7 @@
 _Si tienes una tienda en línea que acepta pagos directamente de los clientes, usarías una App Merchant._
 _Si tienes un marketplace donde actúas como intermediario entre compradores y vendedores, entonces te conviene una Platform para manejar los flujos de pago complejos._
 
-9. Verificamos que este asociada la cuenta de tipo Bussies 
+9. Verificamos que este asociada la cuenta de tipo Bussines 
 
 10. Correcto, con este proceso PayPal nos acaba de crear las credenciales para el uso de su API 
 
@@ -39,9 +39,9 @@ El URL se obtiene de API's SDK's - REST APIs - Api Request, tomamos el que dice 
 El primer paso sera leer el archivo de congiguración, por lo tanto se requieren 3 variables que almacenen los valores de las credenciales de PayPal
 
 ````
-    private string PaypalClientId { get; set; } = "";
-    private string PaypalSecret { get; set; } = "";
-    private string PaypalUrl { get; set; } = "";
+    private string _PaypalClientId { get; set; } = "";
+    private string _PaypalSecret { get; set; } = "";
+    private string _PaypalUrl { get; set; } = "";
 ````
 
 Creamos el constructor 
@@ -49,9 +49,9 @@ Creamos el constructor
 ````
  public CheckoutController(IConfiguration configuration)
  {
-     PaypalClientId = configuration["PaypalSettings:ClientId"]!;
-     PaypalSecret = configuration["PaypalSettings:Secret"]!;
-     PaypalUrl = configuration["PaypalSettings:Url"]!;
+     _PaypalClientId = configuration["PaypalSettings:ClientId"]!;
+     _PaypalSecret = configuration["PaypalSettings:Secret"]!;
+     _PaypalUrl = configuration["PaypalSettings:Url"]!;
 
    
  }
