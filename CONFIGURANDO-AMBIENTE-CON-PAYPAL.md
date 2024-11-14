@@ -220,7 +220,7 @@ Modificamos el script para adecuarlo a nuestras necesidades.
 <script>
     paypal.Buttons({
         async createOrder() {
-            const response = await fetch("@Url.ActionLink("CreateORder", "Checkout")", {
+            const response = await fetch("@Url.ActionLink("CreateOrder", "Checkout")", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
@@ -267,6 +267,24 @@ Llamamos este prototipo desde el NavBar
 <li class="nav-item">
     <a class="nav-link text-dark" asp-area="" asp-controller="Checkout" asp-action="Index">Checkout</a>
 </li>
+````
+Podemos observar que envía errores, esto debido a que no existe el evento CreateOrder dentro del controlador Checkout
+
+Vamos a crearlo 
+````
+ [HttpPost]
+ public async Task<JsonResult> CreateOrder([FromBody]JsonObject data)
+ {
+     var totalAmount = data?["amount"]?.ToString();
+
+     //Si el monto es vacio returnamos el Id de orden vacio 
+     if (totalAmount == null)
+     {
+         return new JsonResult(new { Id = "" });
+     }
+     //Si el monto es correcto, hacemos una petición al servidor de PayPal
+     return new JsonResult(new { Id = "" });
+ }
 ````
 
 
